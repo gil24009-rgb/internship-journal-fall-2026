@@ -1,8 +1,10 @@
 # Materials
 
-[2026-11-05](#2026-11-05) · [2026-10-17](#2026-10-17) · [2026-10-15](#2026-10-15) · [2026-10-14](#2026-10-14)
+[2026-12-16](#2026-12-16) · [2026-11-05](#2026-11-05) · [2026-10-17](#2026-10-17) · [2026-10-15](#2026-10-15) · [2026-10-14](#2026-10-14)
 
 ## Projects
+
+- [IT Intranet / IT Workspace](it-intranet/README.md)
 
 - [BYUI IT Ticket Dashboard](byui-ticket-dashboard/README.md)
 - [CES CNC/SOC Dashboard](ces-ticket-dashboard/README.md)
@@ -11,6 +13,19 @@
 - [Department Newsletter UX/UI and Research](newsletters/README.md)
 - [Ticket Data Automation](ticket-data-automation/README.md)
 - [Visual Team Leadership and Production](visual-team-leadership/README.md)
+
+## 2026-12-16
+
+### CES CNC/SOC Dashboard
+
+- [CES Overall View (Concept)](ces-ticket-dashboard/2026-12-16/ces-all-tickets-concept.png)
+- [CES Assignment View (Concept)](ces-ticket-dashboard/2026-12-16/ces-unassigned-concept.png)
+- [CES UI V3 (Draft)](ces-ticket-dashboard/2026-12-16/ces-ui-v3-draft.png)
+
+### IT Intranet / IT Workspace
+
+- [IT Workspace Desktop (Draft)](it-intranet/2026-12-16/it-workspace-desktop-draft.png)
+- [IT Workspace Mobile (Draft)](it-intranet/2026-12-16/it-workspace-mobile-draft.png)
 
 ## 2026-11-05
 

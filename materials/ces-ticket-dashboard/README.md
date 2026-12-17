@@ -2,7 +2,13 @@
 
 [Materials](../README.md)
 
-[2026-10-17](#2026-10-17) · [2026-10-15](#2026-10-15)
+[2026-12-16](#2026-12-16) · [2026-10-17](#2026-10-17) · [2026-10-15](#2026-10-15)
+
+## 2026-12-16
+
+- [CES Overall View (Concept)](2026-12-16/ces-all-tickets-concept.png)
+- [CES Assignment View (Concept)](2026-12-16/ces-unassigned-concept.png)
+- [CES UI V3 (Draft)](2026-12-16/ces-ui-v3-draft.png)
 
 ## 2026-10-17
 
