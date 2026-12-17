@@ -4,15 +4,15 @@
 
 ### Newst
 
-[November 16, 2026](records/2026-11-16.md)
+[December 16, 2026](records/2026-12-16.md)
 
 ### Recent records
 
-- [November 13, 2026](records/2026-11-13.md)
-- [November 12, 2026](records/2026-11-12.md)
-- [November 11, 2026](records/2026-11-11.md)
-- [November 10, 2026](records/2026-11-10.md)
-- [November 9, 2026](records/2026-11-09.md)
+- [December 15, 2026](records/2026-12-15.md)
+- [December 14, 2026](records/2026-12-14.md)
+- [December 11, 2026](records/2026-12-11.md)
+- [December 10, 2026](records/2026-12-10.md)
+- [December 9, 2026](records/2026-12-09.md)
 
 ## Materials
 
